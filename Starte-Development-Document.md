@@ -4,20 +4,45 @@
 
 ## 技术基底
 
-观星记Starte PC是一款基于Electron的软件，目前仅提供Windows版，这是因为一键设置壁纸功能仅支持Windows端。从[0.4.0版本](https://github.com/zestela/Starte-PC/releases/tag/v0.4.0)开始，观星记使用的各依赖项（其中Node.js和npm是最基础的依赖项，Electron和Electron Builder是开发依赖项，剩余的是生产依赖项）的版本如下：
+观星记Starte PC是一款基于Electron的软件，目前仅提供Windows版，这是因为一键设置壁纸功能仅支持Windows端。从[0.4.0版本](https://github.com/zestela/Starte-PC/releases/tag/v0.4.0)开始，观星记使用的各依赖项的版本如下：
 
 | 依赖项 | 版本 |
 | ----------- | ----------- |
-| Node.js      | `18.18.0`      |
+| node.js      | `18.18.0`      |
 | npm   | `9.8.1` |
-| Electron   | `21.3.3` |
-| Electron Builder   | `23.6.0` |
+| electron   | `21.3.3` |
+| electron-builder   | `23.6.0` |
 | axios   | `1.2.2` |
 | form-data   | `4.0.0` |
 | node-machine-id   | `1.1.12` |
 | v8-compile-cache   | `2.3.0` |
 
 
-开发者可以于Node.js官网下载Node.js并根据互联网上的指导安装并配置Node.js和npm环境，然后clone本仓库的源代码到本地，在解压的目录下运行`cnpm install`以安装所有需要的依赖项。这里推荐使用cnpm而非npm，防止证书过期的风险。观星记开发过程中还使用了pnpm。在接下来的文档中，我们一律使用pnpm，但使用cnpm或npm也不会造成过大的不良影响，这取决于开发者的喜好。
+开发者可以于node.js官网下载node.js并根据互联网上的指导安装并配置node.js和npm环境，然后clone本仓库的源代码到本地，在解压的目录下运行`npm install`以安装所有需要的依赖项。
 
-## 
+这里推荐使用cnpm而非npm，防止证书过期的风险。观星记开发过程中还使用了pnpm。在接下来的文档中，我们一律使用pnpm，但使用cnpm或npm也不会造成过大的不良影响，这取决于开发者的喜好。
+
+## 版本号命名
+
+从v0.4.1版本开始，观星记采取新的版本号命名方式：
+
+- 所有版本号均以v开头
+- 主版本号：主要用于标识软件整体重写或不向后兼容的改变。当软件有重大变更时，主版本号递增，次版本和修订号清零。例如，从版本号1.9.1升级到2.0.0
+- 次版本号：用于标识功能更新或增加功能。主版本号不变，次版本号递增，修订号清零。例如，从版本号1.5.1升级到1.6.0
+- 修订号：用于标识Bug修复发布。主版本号和次版本号不变，修订号递增。例如，从版本号1.5.0升级到1.5.1
+
+今后不再在版本号中标注“beta”字样和发布日期，也不标注构建次数、送测版本号等。
+
+## API
+
+由于discoverse.space已经更名为zestela，0.4.0版本前的所有观星记均不可使用。从0.4.0版本开始，观星记使用的所有API如下：
+
+- 获取today图片：https://api.zestela.co/new-mainpage/get-mainpage.php
+- 获取往日图片：https://api.zestela.co/new-mainpage/get-mainpage-history-list.php
+- 根据id获取图片：https://api.zestela.co/new-mainpage/get-photo-title-describe-links.php?id=`Id`
+- 获取观星句子：https://api.zestela.co/new-book/get-book-sentence-list.php
+- 获取沧溟文章列表：https://api.zestela.co/vicissitudes/vicissitudes.php
+- 根据id获取沧溟文章详情：https://api.zestela.co/vicissitudes/get-vici-by-id.php?id=`Id`
+- 获取最新版本：https://api.zestela.co/banben.json
+
+除了以上提供的公开API，源代码中还使用了其他POST的API，这些没有公开提供的API是禁止使用的。根据[观星记许可协议](https://zestela.co/starte-agreement)，使用这些未公开授权的API甚至用这些API从事破坏观星记后端服务的行为是不被允许的。
