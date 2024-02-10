@@ -17,3 +17,8 @@
 
 > 其中，Node.js和npm是最基础的依赖项，Electron和Electron Builder是开发依赖项（devDependencies），剩余的是生产依赖项（dependencies）。
 
+开发者可以于Node.js官网下载Node.js并根据互联网上的指导安装。然后请clone本仓库的源代码，在解压的目录下运行`cnpm install`可以安装所有需要的依赖项。
+
+> 注：这里推荐使用cnpm而非npm，防止证书过期的风险。观星记开发过程中还使用了pnpm。在接下来的开发过程中一律使用pnpm，但使用cnpm或npm不存在太大差异。
+
+## 
