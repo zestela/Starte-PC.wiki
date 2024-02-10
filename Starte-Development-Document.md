@@ -35,14 +35,14 @@
 
 ## API
 
-由于discoverse.space已经更名为zestela，原域名也早已到期，因此0.4.0版本前的所有API均不可使用。由于观星记所使用的图片均来自互联网，秉承着互联网开放共享自由的原则，观星记愿意并且应当公开自己的API，并认为这才是真正的共享精神、互联网精神。从0.4.0版本开始，观星记使用的所有API如下：
+由于discoverse.space已经更名为zestela，原域名也早已到期，因此0.4.0版本前的所有API均不可使用。由于观星记所使用的图片均来自互联网，秉承着互联网开放共享自由的原则，观星记愿意并且应当公开自己的API，并认为这才是真正的共享精神、互联网精神。从0.4.0版本开始，观星记使用的所有API如下，其中`{id}`是自然数：
 
 - 获取today图片：`https://api.zestela.co/new-mainpage/get-mainpage.php`
 - 获取往日图片：`https://api.zestela.co/new-mainpage/get-mainpage-history-list.php`
-- 根据id获取图片：`https://api.zestela.co/new-mainpage/get-photo-title-describe-links.php?id={Id}`
+- 根据id获取图片：`https://api.zestela.co/new-mainpage/get-photo-title-describe-links.php?id={id}`
 - 获取观星句子：`https://api.zestela.co/new-book/get-book-sentence-list.php`
 - 获取沧溟文章列表：`https://api.zestela.co/vicissitudes/vicissitudes.php`
-- 根据id获取沧溟文章详情：`https://api.zestela.co/vicissitudes/get-vici-by-id.php?id={Id}`
+- 根据id获取沧溟文章详情：`https://api.zestela.co/vicissitudes/get-vici-by-id.php?id={id}`
 - 获取最新版本：`https://api.zestela.co/banben.json`
 
 除了以上的公开授权API以外，开发者不得使用源代码中没有公开授权的其他API。根据[观星记许可协议](https://zestela.co/starte-agreement)，使用源代码中未公开授权的API从事破坏观星记后端服务的行为严重违反规则的，观星记保留一切维护自身合法权益的权利。
