@@ -17,8 +17,7 @@
 | node-machine-id   | `1.1.12` |
 | v8-compile-cache   | `2.3.0` |
 
-
-开发者可以于node.js官网下载node.js并根据互联网上的指导安装并配置node.js和npm环境，然后clone本仓库的源代码到本地，在解压的目录下运行`npm install`以安装所有需要的依赖项。
+开发者可以于node.js官网下载node.js 18.18.0并根据互联网上的指导文档安装配置node.js和npm环境，然后clone本仓库的源代码到本地，在解压的目录下运行`npm install`以安装所有需要的依赖项。
 
 这里推荐使用cnpm而非npm，防止证书过期的风险。观星记开发过程中还使用了pnpm。在接下来的文档中，我们一律使用pnpm，但使用cnpm或npm也不会造成过大的不良影响，这取决于开发者的喜好。
 
@@ -35,7 +34,7 @@
 
 ## API
 
-由于discoverse.space已经更名为zestela，原域名也早已到期，因此0.4.0版本前的所有API均不可使用。由于观星记所使用的图片均来自互联网，秉承着互联网开放共享自由的原则，观星记愿意并且应当公开自己的API，并认为这才是真正的共享精神、互联网精神。从0.4.0版本开始，观星记使用的所有API如下，其中`{id}`是自然数：
+由于观星记所使用的图片均来自互联网，秉承着互联网开放共享的原则，观星记愿意并且应当公开自己的API，并认为这才是真正的互联网精神。从0.4.0版本开始，观星记的可公开API如下，其中`{id}`是从0开始的整数：
 
 - 获取today图片：`https://api.zestela.co/new-mainpage/get-mainpage.php`
 - 获取往日图片：`https://api.zestela.co/new-mainpage/get-mainpage-history-list.php`
@@ -45,4 +44,6 @@
 - 根据id获取沧溟文章详情：`https://api.zestela.co/vicissitudes/get-vici-by-id.php?id={id}`
 - 获取最新版本：`https://api.zestela.co/banben.json`
 
-除了以上的公开授权API以外，开发者不得使用源代码中没有公开授权的其他API。根据[观星记许可协议](https://zestela.co/starte-agreement)，使用源代码中未公开授权的API从事破坏观星记后端服务的行为严重违反规则的，观星记保留一切维护自身合法权益的权利。
+除了以上的公开API以外，开发者不得使用观星记源代码中任何没有展示在上述列表中的其他API。滥用API是不能容忍的，这是对观星记服务器资源的非法侵占。如果有人妄图利用API从事刷流量、上传非法或误导性数据、破坏后台数据库结构等严重侵犯观星记财产权益的行为，我们有权采用一切手段维护自身合法权利。
+
+观星记提供的API均为json格式。一般地，开发者可以通过`fetch`或`axios`等方式来获取API并提取其中的json。
