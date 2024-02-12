@@ -34,12 +34,13 @@
 
 ## API
 
-由于观星记所使用的图片均来自互联网，秉承着互联网开放共享的原则，观星记愿意并且应当公开自己的API，并认为这才是真正的互联网精神。从0.4.0版本开始，观星记的可公开API如下，其中`{id}`是从0开始的整数：
+由于观星记所使用的图片均来自互联网，秉承着互联网开放共享的原则，观星记愿意并且应当公开自己的API，并认为这才是真正的互联网精神。从v0.4.2版本开始，观星记的可公开API如下，其中`{id}`是从0开始的整数：
 
 - 获取today图片：`https://api.zestela.co/new-mainpage/get-mainpage.php`
 - 获取往日图片：`https://api.zestela.co/new-mainpage/get-mainpage-history-list.php`
 - 根据id获取图片：`https://api.zestela.co/new-mainpage/get-photo-title-describe-links.php?id={id}`
-- 获取观星句子：`https://api.zestela.co/new-book/get-book-sentence-list.php`
+- 获取观星句子：`https://api.zestela.co/new-book/new-get-book-sentence-list.php`
+- 获取包括今日图片在内的过去图片列表：`https://api.zestela.co/new-book/new-get-mainpage-list.php`
 - 获取沧溟文章列表：`https://api.zestela.co/vicissitudes/vicissitudes.php`
 - 根据id获取沧溟文章详情：`https://api.zestela.co/vicissitudes/get-vici-by-id.php?id={id}`
 - 获取最新版本：`https://api.zestela.co/banben.json`
